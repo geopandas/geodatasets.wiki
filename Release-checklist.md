@@ -5,7 +5,7 @@ Before releasing:
 Releasing:
 
 * Make an empty release commit: ``git commit --allow-empty -m 'RLS: 2023.2.0'``
-* Tag the commit using an annotated tag. ``git tag -a 2023..0 -m "Version 2021.2.0"``
+* Tag the commit using an annotated tag. ``git tag -a 2023.2.0 -m "Version 2023.2.0"``
 * Push the RLS commit ``git push upstream main``
 * Also push the tag! ``git push upstream --tags ``
 * Then the github worflow will create sdist/wheel, upload to PyPI, create a GitHub release, and attach the sdist
